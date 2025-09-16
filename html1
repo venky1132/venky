@@ -1,0 +1,17 @@
+<html>
+  <head>
+    <title>
+      table tag
+    </title>
+  </head>
+  <body>
+    <table colspan="5" rowspan="5">
+      <td>
+      <th>name</th>
+      <th>roll</th>
+      <th>suc code</th>
+      </td>
+    </table>
+  </body>
+</html>
+      
